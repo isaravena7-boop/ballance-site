@@ -54,25 +54,28 @@ confunda com buraco e "resolva" preenchendo.
 Aqui sim é buraco: a escola tem a informação, ela só não chegou. Cada item traz
 o que exatamente precisa vir de volta e o que acontece na página quando chegar.
 
-## 1. Aula experimental — RESPONDIDA em 01/09/2026, com quatro pontas soltas
+## 1. Aula experimental — RESPONDIDA em 01/09/2026, com duas pontas soltas
 
 A direção respondeu, e a resposta virou conteúdo: seção `#experimental` (entre
 localização e o CTA final), item no menu, segundo botão do herói e uma linha no
-fim da grade. Publicado: que existe, que é **paga e o valor volta na primeira
-mensalidade** quando a família fecha o plano, que dura uma aula inteira, que se
+fim da grade. Publicado: que existe, que é **paga antes da
+aula**, que dura uma aula inteira, que se
 agenda até a véspera conforme a disponibilidade, que vale para qualquer turma da
 grade, o que levar, que o responsável assiste de fora, e que é uma por
 modalidade.
 
 **O valor não foi publicado, e não é esquecimento:** D1 vale para ele também. O
-fato forte — é paga e volta como desconto — se diz inteiro sem citar número.
+fato — é paga, e o pagamento é feito antes da aula — se diz inteiro sem citar número.
+
+**Mudou em 18/12/2026:** a taxa não é descontada de nada. O texto "o valor volta
+na primeira mensalidade" saiu da página em 21/12/2026, por ordem do Vinícius.
 
 | | |
 |---|---|
 | **Quem responde as pontas** | Secretaria |
-| **O que ainda falta** | (a) **Cabelo**: precisa ir preso? (b) **Sapatilha**: a meia antiderrapante serve nos níveis do syllabus também, ou dali para cima já se pede sapatilha? (c) **Prazo do desconto**: a experimental de hoje ainda abate a mensalidade de daqui a dois meses? (d) **Quando a família não fecha**, o valor fica com a escola? |
-| **Por que não viraram texto** | Nenhuma das quatro estava na resposta, e nenhuma se adivinha. A de sapatilha muda o que a mãe compra **antes** de vir; a de prazo muda se ela marca hoje ou depois das férias |
-| **Quando chegar** | (a) e (b) entram na caixa "O que levar"; (c) e (d), na caixa "É paga — e o valor volta" |
+| **O que ainda falta** | (a) **Cabelo**: precisa ir preso? (b) **Sapatilha**: a meia antiderrapante serve nos níveis do syllabus também, ou dali para cima já se pede sapatilha? |
+| **Por que não viraram texto** | Nenhuma das duas estava na resposta, e nenhuma se adivinha. A de sapatilha muda o que a mãe compra **antes** de vir |
+| **Quando chegar** | (a) e (b) entram na caixa "O que levar" |
 
 ## 2. Uniforme e sapatilha
 
